@@ -35,6 +35,13 @@
 I reproduce the double-descent test-error curve for linear least squares with the number of training points $n$ fixed and the number of parameters varied, on a synthetic dataset with noisy linear labels and on a real regression dataset (UCI Appliances Energy Prediction). On the real data, complexity is varied in two ways: by adding raw features, and by adding random Fourier features as in the original paper. In all three settings the training error reaches zero at the interpolation threshold, where the test error peaks by two to five orders of magnitude, and then decreases again as the model grows. The synthetic curve agrees with the closed-form expected risk to within a few percent. Ridge regression with a cross-validated penalty removes the peak completely. Gradient descent started at zero converges to the same minimum-norm solution as the closed form, and early stopping acts as a regulariser. The results also show the limits of the phenomenon: the over-parameterised minimum-norm model beats the classical optimum only when the signal is spread over many weak features, and on the noisy real dataset it never beats a simple regularised or constant predictor.
 \end{abstract}
 
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}\footnotesize
+\textbf{Declaration.} I declare that this material, which I now submit for assessment, is entirely my own work and has not been taken from the work of others, save and to the extent that such work has been cited and acknowledged within the text of my work. I understand that plagiarism, collusion, and copying are grave and serious offences in the university and accept the penalties that would be imposed should I engage in plagiarism, collusion or copying. This assignment, or any part of it, has not been previously submitted by me or any other person for assessment on this or any other course of study.\\[3pt]
+\textit{Sofya Strelskaya (47912A)}
+\end{minipage}}
+\end{center}
+
 %=====================================================================
 \section{Introduction}
 %=====================================================================
